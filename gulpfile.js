@@ -11,4 +11,5 @@ function watchFiles() {
   watch('src/scss/**/*.scss', compileSass);
 }
 
+exports.compileSass = compileSass;
 exports.default = series(compileSass, watchFiles);
